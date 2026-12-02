@@ -1,5 +1,28 @@
 @use 'vars' as *;
 
+// 본문 건너뛰기: 키보드로 Tab을 누르면 맨 먼저 나타남
+.skip {
+  position: fixed;
+  top: 1.2rem;
+  left: 1.2rem;
+  z-index: 60;
+  padding: 1rem 1.8rem;
+  border-radius: 99.9rem;
+  background: $ink;
+  color: $bg;
+  font-size: 1.4rem;
+  font-weight: 500;
+  transform: translateY(-200%);
+
+  &:focus {
+    transform: none
+  }
+}
+
+main:focus {
+  outline: 0
+}
+
 header {
   position: fixed;
   top: 0;
@@ -130,7 +153,8 @@ footer {
     border-top: 1px solid rgba($ink, .25);
     font-size: 1.4rem;
 
-    a:hover {
+    a:hover,
+    button:hover {
       text-decoration: underline
     }
   }

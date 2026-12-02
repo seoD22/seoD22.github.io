@@ -3,7 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>About — Yun Seo Hee</title>
+<title>About — 윤서희 | 웹 퍼블리셔</title>
+<meta name="description" content="소통과 협업으로 개발 환경까지 개선해 온 3년차 웹 퍼블리셔 윤서희의 경력, 학력, 자격증, 보유 기술을 소개합니다.">
+<meta name="theme-color" content="#FBFBF8">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="About — 윤서희 | 웹 퍼블리셔">
+<meta property="og:description" content="소통과 협업으로 개발 환경까지 개선해 온 3년차 웹 퍼블리셔 윤서희를 소개합니다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -11,11 +17,12 @@
 <script>try{if(sessionStorage.getItem('nav')==='1')document.documentElement.className='is-nav'}catch(e){}</script>
 </head>
 <body data-page="about">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
 <header>
   <h1><a class="logo" href="index.html">Yun Seo Hee</a></h1>
-  <nav><a href="index.html" data-n="home">Home</a><a href="about.html" data-n="about">About</a><a href="work.html" data-n="work">Work</a><a href="contact.html" data-n="contact">Contact</a></nav>
+  <nav aria-label="주요 메뉴"><a href="index.html" data-n="home">Home</a><a href="about.html" data-n="about">About</a><a href="project.html" data-n="project">Project</a></nav>
 </header>
-<main>
+<main id="main" tabindex="-1">
 <section class="ph wrap">
   <h2 class="disp">About me</h2>
   <p class="ph-sub">안녕하세요 소통과 협업에 강한 3년차 경력의 퍼블리셔, 윤서희입니다.</p>
@@ -32,6 +39,17 @@
           <li>E.cobbt258@naver.com</li>
         </ul>
       </div>
+      <div class="grp career">
+        <h3>CAREER</h3>
+        <ul>
+          <li class="has-dt"><span class="dt">2024.09 ~ 2026.10 (2년 2개월)</span>엘루오씨앤씨 
+            <!-- <br>KT 닷컴 · KT 마이알뜰폰 · KT 엔터프라이즈 운영 및 유지보수 -->
+          </li>
+          <li class="has-dt"><span class="dt">2023.06 ~ 2024.03 (10개월)</span>와커스
+            <!-- <br>병원 사이트 및 CMS 페이지 제작 -->
+          </li>
+        </ul>
+      </div>
       <div class="grp">
         <h3>EDUCATION</h3>
         <ul>
@@ -41,7 +59,7 @@
       </div>
     </div>
 
-    <div class="avatar"><img src="images/profile.jpeg" alt="윤서희 프로필 사진"></div>
+    <div class="avatar"><img src="images/profile.webp" width="1181" height="1575" alt="윤서희 프로필 사진"></div>
 
     <div class="col r">
       <div class="grp">
@@ -54,7 +72,7 @@
       <div class="grp skill">
         <h3>SKILL</h3>
         <ul>
-          <li>HTML/CSS</li><li>Javascript</li><li>Jquery</li><li>Figma</li><li>Photoshop</li><li>gitLab/gitHub</li>
+          <li>HTML/CSS</li><li>SCSS</li><li>Javascript</li><li>jQuery</li><li>웹 접근성</li><li>Figma</li><li>Photoshop</li><li>GitLab/GitHub</li>
         </ul>
       </div>
     </div>
@@ -64,38 +82,32 @@
 <section class="likes">
   <h2 class="sec-t">likes</h2>
   <div class="likes-track">
-    <div class="lk"><img src="images/exp_04_3.png" alt=""><span>Trip</span></div>
-    <div class="lk"><video src="images/video_like.mp4" autoplay muted loop playsinline></video><span>Game</span></div>
-    <div class="lk"><img src="images/like_03.png" alt=""><span>Friends</span></div>
-    <div class="lk"><img src="images/like_04.jpg" alt=""><span>Music</span></div>
+    <div class="lk"><img src="images/exp_04_3.webp" alt=""><span>Trip</span></div>
+    <div class="lk"><video src="images/video_like.mp4" autoplay muted loop playsinline aria-hidden="true"></video><span>Game</span></div>
+    <div class="lk"><img src="images/like_03.webp" alt=""><span>Friends</span></div>
+    <div class="lk"><img src="images/like_04.webp" alt=""><span>Music</span></div>
   </div>
 </section>
 
 <section class="exp wrap">
-  <h2 class="sec-t">experience</h2>
+  <h2 class="sec-t">activities</h2>
   <div class="ex-grid">
-    <figure class="ex"><img src="images/exp_01_1.png" alt="대학교 임원 활동 사진"><figcaption>대학교 임원 활동</figcaption></figure>
-    <figure class="ex"><img src="images/exp_01_2.png" alt=""></figure>
-    <!-- <figure class="ex"><img src="images/exp_02_1.png" alt="대학교 졸업 사진"><figcaption>대학교 졸업</figcaption></figure>
-    <figure class="ex"><img src="images/exp_02_2.png" alt=""></figure> -->
-    <figure class="ex"><img src="images/exp_03_1.png" alt="웹퍼블리셔 교육 이수 사진"><figcaption>웹퍼블리셔 교육 이수</figcaption></figure>
-    <figure class="ex"><img src="images/exp_03_2.png" alt=""></figure>
-    <figure class="ex"><img src="images/exp_04_1.png" alt="일본 여행 사진"><figcaption>일본 여행</figcaption></figure>
-    <figure class="ex"><img src="images/exp_04_2.png" alt=""></figure>
-    <figure class="ex"><img src="images/exp_04_3.png" alt=""></figure>
-    <figure class="ex"><img src="images/exp_05_1.png" alt="유기견 봉사 활동 사진"><figcaption>유기견 봉사</figcaption></figure>
-    <figure class="ex"><img src="images/exp_05_2.png" alt=""></figure>
+    <figure class="ex"><img src="images/exp_01_1.webp" loading="lazy" decoding="async" alt="대학교 임원 활동 사진"><figcaption>대학교 임원 활동</figcaption></figure>
+    <figure class="ex"><img src="images/exp_01_2.webp" loading="lazy" decoding="async" alt=""></figure>
+    <figure class="ex"><img src="images/exp_03_1.webp" loading="lazy" decoding="async" alt="웹퍼블리셔 교육 이수 사진"><figcaption>웹퍼블리셔 교육 이수</figcaption></figure>
+    <figure class="ex"><img src="images/exp_03_2.webp" loading="lazy" decoding="async" alt=""></figure>
+    <figure class="ex"><img src="images/exp_05_1.webp" loading="lazy" decoding="async" alt="유기견 봉사 활동 사진"><figcaption>유기견 봉사</figcaption></figure>
+    <figure class="ex"><img src="images/exp_05_2.webp" loading="lazy" decoding="async" alt=""></figure>
   </div>
 </section>
-
-<section class="ct wrap">
+<section class="ct wrap" id="contact">
   <h2 class="disp"><span class="ln"><span>Web Publisher</span></span><span class="ln"><span>Portfolio</span></span></h2>
-  <div class="ct-meta"><a href="mailto:cobbt258@naver.com">Email cobbt258@naver.com</a><a href="tel:01054805732">Tel. 010-5480-5732</a></div>
+  <div class="ct-meta"><a href="mailto:cobbt258@naver.com">Email cobbt258@naver.com</a><button type="button" data-copy="cobbt258@naver.com">이메일 복사</button></div>
 </section>
 </main>
 <footer><span>© 2026 Yun Seo Hee</span><span>Web Publisher</span></footer>
 <div class="cover" id="cover"></div>
-<div class="toast" id="toast">이메일 주소를 복사했어요</div>
+<div class="toast" id="toast" role="status" aria-live="polite">이메일 주소를 복사했어요</div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>

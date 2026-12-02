@@ -1,0 +1,470 @@
+@use 'vars' as *;
+
+.ph {
+  margin-top: clamp(6.4rem, 9vw, 12rem);
+
+  h2 {
+    font-size: clamp(2rem,6vw,8rem);
+  }
+
+  .ph-sub {
+    margin: 2rem 0 0;
+    font-size: clamp(1.6rem, 1.6vw, 1.8rem);
+    word-break: keep-all
+  }
+}
+
+.me {
+  margin-top: clamp(6.4rem, 9vw, 12rem);
+  padding-bottom: clamp(6.4rem, 9vw, 12rem);
+
+  .me-wrap {
+    --av: clamp(24rem, 38vw, 46rem); // 원 지름
+    --ring: 1.6rem; // 원을 두르는 흰색 테두리 두께
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--av) minmax(0, 1fr);
+    align-items: stretch;
+
+    @include sp {
+      --av: min(70vw, 28rem);
+      grid-template-columns: 1fr;
+      gap: 3.2rem;
+    }
+  }
+
+  .avatar {
+    position: relative;
+    z-index: 1; // 선보다 위에 그려져서 선이 원 뒤로 들어가 보임
+    align-self: center;
+    width: var(--av);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #E6E7E1;
+    box-shadow: 0 0 0 var(--ring) $bg; // 배경색과 같은 테두리
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+    @include sp {
+      order: -1;
+      justify-self: center;
+    }
+  }
+
+  .col {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 3.2rem;
+
+    &.l .grp>h3,
+    &.l .grp>ul {
+      max-width: 34rem;
+    }
+
+    &.r .grp>h3,
+    &.r .grp>ul {
+      width: min(100%, 24rem);
+      margin-left: auto;
+
+      @include sp {
+        width: 100%;
+        margin-left: 0;
+      }
+    }
+
+    // 선: 바깥 끝 → 원의 중심까지 (원이 위에서 덮음)
+    &.l .grp::before {
+      left: 0;
+      right: calc(var(--av) / -2);
+      transform-origin: right;
+    }
+
+    &.r .grp::before {
+      right: 0;
+      left: calc(var(--av) / -2);
+      transform-origin: left;
+    }
+  }
+
+  .grp {
+    --s: 1; // 선 그려지는 애니메이션용 (scaleX)
+    position: relative;
+    padding-top: 2.4rem;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      height: 1px;
+      background: #B7B9B3;
+      transform: scaleX(var(--s));
+    }
+
+    h3 {
+      margin: 0 0 1.2rem;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: $ink
+    }
+
+    li {
+      padding: .6rem 0;
+      color: $mute;
+      font-size: 1.5rem;
+      word-break: keep-all
+    }
+
+    .nm {
+      color: $ink;
+      font-weight: 500
+    }
+
+    .has-dt {
+      padding-left: 8rem;
+      text-indent: -8rem;
+    }
+
+    .dt {
+      display: inline-block;
+      width: 8rem;
+      text-indent: 0;
+      font-size: 1.4rem
+    }
+
+    &.skill ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .8rem;
+    }
+
+    &.skill li {
+      padding: .6rem 1.4rem;
+      border: 1px solid $line;
+      border-radius: 99.9rem;
+      color: $ink;
+      font-size: 1.4rem;
+    }
+  }
+
+  // 모바일: 선은 전체 폭
+  @include sp {
+    .col.l .grp::before,
+    .col.r .grp::before {
+      left: 0;
+      right: 0;
+    }
+  }
+}
+
+.likes {
+  height: calc(100svh - var(--h));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  background: #F1F2EE;
+
+  > h2 {
+    @include pad;
+    margin-bottom: 2.4rem
+  }
+
+  .likes-track {
+    display: flex;
+    align-items: center;
+    gap: clamp(1.6rem, 2.4vw, 3.2rem);
+    @include pad;
+    width: max-content
+  }
+
+  .lk {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    color: #fff;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    text-align: right;
+    border-radius: $radius;
+    padding: 2.4rem;
+    flex: none;
+
+    img,
+    video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(transparent 50%, rgba(0, 0, 0, .45));
+      z-index: -1
+    }
+
+    > span {
+      font-size: clamp(1.8rem,3vw,2.5rem);
+      letter-spacing: -.03em;
+      line-height: 1
+    }
+
+    &:nth-child(1) {
+      width: clamp(24rem, 28vw, 42rem);
+      height: clamp(30rem, 54vh, 52rem)
+    }
+
+    &:nth-child(2) {
+      width: clamp(30rem, 38vw, 56rem);
+      height: clamp(22rem, 36vh, 34rem)
+    }
+
+    &:nth-child(3) {
+      width: clamp(22rem, 24vw, 36rem);
+      height: clamp(28rem, 48vh, 46rem)
+    }
+
+    &:nth-child(4) {
+      width: clamp(28rem, 32vw, 48rem);
+      height: clamp(32rem, 60vh, 58rem)
+    }
+  }
+
+  @include sp {
+    height: auto;
+    padding: 4.8rem 0;
+
+    .likes-track {
+      width: auto;
+      overflow-x: auto
+    }
+
+    .lk:nth-child(n) {
+      width: 70vw;
+      height: 50vh
+    }
+  }
+}
+
+.exp {
+  padding-top: clamp(8rem, 12vw, 16rem);
+  padding-bottom: clamp(8rem, 12vw, 16rem);
+  overflow: hidden;
+
+  .ex-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: clamp(1.6rem, 3vw, 4rem);
+    align-items: start
+  }
+
+  .ex {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    border-radius: $radius;
+    background: #E6E7E1;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(1) opacity(.75);
+      transition: filter .5s, transform .9s
+    }
+
+    // 키워드는 대표 이미지에만 있음 (figcaption이 없는 이미지는 키워드 없음)
+    figcaption {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: clamp(1.6rem, 2vw, 2.8rem);
+      color: #fff;
+      font-weight: 800;
+      font-size: clamp(2.2rem, 3vw, 4rem);
+      letter-spacing: -.02em;
+      background: rgba($ink, .45);
+      opacity: 0;
+      transition: opacity .4s
+    }
+
+    &:hover {
+      img {
+        filter: none;
+        transform: scale(1.05)
+      }
+
+      figcaption {
+        opacity: 1
+      }
+    }
+
+    // 같은 키워드의 다른 이미지도 함께 컬러로 (about.js가 .on 클래스를 붙임)
+    &.on img {
+      filter: none
+    }
+
+    // 6개 패턴이 반복되는 불규칙 배치
+    &:nth-child(6n+1) { grid-column: 1/6;  aspect-ratio: 4/5 }
+    &:nth-child(6n+2) { grid-column: 7/12; aspect-ratio: 1; margin-top: 12vw }
+    &:nth-child(6n+3) { grid-column: 2/7;  aspect-ratio: 16/10;}
+    &:nth-child(6n+4) { grid-column: 8/13; aspect-ratio: 3/4; margin-top: 4vw }
+    &:nth-child(6n+5) { grid-column: 1/8;  aspect-ratio: 16/9; margin-top: -8vw;}
+    &:nth-child(6n)   { grid-column: 9/13; aspect-ratio: 1; margin-top: 6vw }
+  }
+
+  @include sp {
+    .ex-grid {
+      grid-template-columns: 1fr
+    }
+
+    .ex:nth-child(n) {
+      grid-column: auto;
+      margin-top: 0
+    }
+  }
+
+  @media (hover:none) {
+    .ex {
+      img {
+        filter: none
+      }
+
+      figcaption {
+        opacity: 1
+      }
+    }
+  }
+}
+
+.co {
+  padding-top: clamp(4.8rem, 7vw, 9.6rem);
+  padding-bottom: clamp(4.8rem, 7vw, 9.6rem);
+
+  .co-h {
+    margin-bottom: clamp(3.2rem, 5vw, 6.4rem);
+
+    .co-t {
+      font-size: clamp(3.6rem, 6.4vw, 8rem)
+    }
+  }
+
+  .pj {
+    margin-bottom: clamp(5.6rem, 8vw, 11.2rem);
+
+    .pj-t {
+      margin: 0 0 0.6rem;
+      font-size: clamp(2.2rem, 2.6vw, 3.6rem)
+    }
+
+    .pj-d {
+      margin: 0 0 2.4rem;
+      color: $mute
+    }
+
+    .pj-g {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: clamp(1.2rem, 2vw, 2.4rem);
+
+      @include sp {
+        grid-template-columns: 1fr
+      }
+    }
+
+    figure {
+      margin: 0;
+      overflow: hidden;
+      border-radius: $radius;
+      background: #E6E7E1;
+
+      img {
+        width: 100%;
+        height: auto
+      }
+
+      &.full {
+        grid-column: 1/-1
+      }
+    }
+  }
+}
+
+.contact-pg {
+  .blk {
+    padding: clamp(4rem, 6vw, 8rem) 0;
+  }
+
+  dl {
+    display: grid;
+    grid-template-columns: 14rem 1fr;
+    border-top: 1px solid $ink
+  }
+
+  dt,
+  dd {
+    margin: 0;
+    padding: 1.4rem 0;
+    border-bottom: 1px solid $line
+  }
+
+  dt {
+    color: $mute;
+    font-size: 1.4rem
+  }
+
+  .sec-hint {
+    margin: 1.6rem 0 0;
+    color: $mute;
+    font-size: 1.4rem
+  }
+
+  .mail {
+    font-family: $disp;
+    font-weight: 800;
+    font-size: clamp(2.8rem, 7.4vw, 8.4rem);
+    letter-spacing: -.04em;
+    line-height: 1;
+    text-align: left;
+    word-break: break-all;
+    transition: color .3s;
+
+    &:hover {
+      color: $accent
+    }
+  }
+}
+
+.task-list {
+  margin-top: 2.4rem;
+  border-top: 1px solid $ink;
+
+  li {
+    display: grid;
+    grid-template-columns: 18rem 1fr;
+    gap: 1.6rem;
+    padding: 1.6rem 0;
+    border-bottom: 1px solid $line;
+
+    @include sp { grid-template-columns: 1fr; gap: .4rem; }
+  }
+
+  b { font-weight: 700; }
+  span { color: $mute; word-break: keep-all; }
+}

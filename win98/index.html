@@ -12,6 +12,82 @@
   <script defer src="./src/js/main.js"></script>
 </head>
 <body class="portfolio-win98">
+  <!-- 인트로 부팅 -->
+  <!-- <div class="boot_screen">
+    <div id="win-boot" class="window_container _min">
+      <div class="bar">
+        <div class="title">
+          <i class="desctop"></i>
+          <h3>Windows 98 Setup</h3>
+        </div>
+        <div class="bar_btns">
+          <button class="btn_box close" disabled>close</button>
+        </div>
+      </div>
+      <div class="inner">
+        <div class="boot_top">
+          <img src="../assets/images/about/img_dino.png" alt="픽셀 공룡 이미지">
+          <p>Updating..<span>.</span></p>
+        </div>
+        <div class="loading_bar">
+          <div class="block"></div>
+        </div>
+      </div>
+    </div>
+  </div> -->
+
+  <!-- 인트로 팝업 -->
+  <!-- <div id="win-intro" class="window_container _min">
+    <div class="bar">
+      <div class="title">
+        <i class="desctop"></i>
+        <h3>Welcome!</h3>
+      </div>
+      <div class="bar_btns">
+        <button class="btn_box close" disabled>close</button>
+      </div>
+    </div>
+    <div class="inner">
+      <div class="content">
+        <img class="window_logo" src="../assets/images/about/logo_window98.png" alt="Microsoft Windows98 이미지">
+        <div class="cont_body">
+          <div class="_l button_list">
+            <p>CONTENT</p>
+            <ul>
+              <li class="active_resume" style="--folder-color: #009CFF;"><button class="clickable" aria-label="윤서희 간략소개 보기">Who is Seohee</button></li>
+              <li style="--folder-color: #FF3100;"><button class="clickable" aria-label="윤서희와 연락하기">Connection to me</button></li>
+              <li style="--folder-color: #6BCE39;"><button class="clickable" aria-label="기술 스택">Discover My Skills</button></li>
+              <li style="--folder-color: #FFCE00;"><button class="clickable" aria-label="내가 좋아하는 것들">Favorite Things</button></li>
+            </ul>
+          </div>
+
+          <div class="_r text_wrap">
+            <strong>Welcome</strong>
+            <p>윤서희의 통합 경력 관리 시스템에 접속하신 여러분, 환영합니다!
+            <br><br>
+            본 페이지는 윤서희의 퍼블리셔로서의 경력 데이터와 함께, 시스템의 원동력이 되는 개인적인 취향들을 효율적으로 탐색할 수 있도록 구성되었습니다.
+            <br><br>
+            준비된 메뉴를 통해 저의 다채로운 매력과 전문 지식을 자유롭게 둘러보시기 바랍니다.</p>
+          </div>
+        </div>
+
+        <div class="cont_footer">
+          <form action="" class="popup_form">
+            <input type="checkbox" id="show_startup">
+            <label for="show_startup">
+              윤서희의 통합 경력 관리 시스템 접속 동의하기.
+            </label>
+          </form>
+
+          <button class="common_btn checked_btn" disabled><span class="underLine">E</span>nter</button>
+        </div>
+
+      
+      </div>
+      
+    </div>
+  </div> -->
+
   <div class="win-content">
     <div class="content-wrap">
       <!-- 배경 아이콘 -->
@@ -439,16 +515,25 @@
     </div>
   </div>
 
-  <!-- 강아지 -->
+  <!-- 강아지 도우미 -->
   <div class="help-puppy">
-    <div class="bubble">
-      <div class="bubble-txt">
-        <p>반가워요!</p>
-        <button type="button">폰트 바꾸기</button>
+    <button type="button" class="puppy-btn" aria-expanded="false" aria-controls="puppy-bubble" aria-label="도우미 강아지 도움말">
+      <img src="./assets/images/puppy.gif" class="puppy" alt="">
+    </button>
+    <div id="puppy-bubble" class="bubble" role="dialog" aria-labelledby="puppy-title">
+      <div class="bubble-inner">
+        <button type="button" class="bubble-close" aria-label="말풍선 닫기">×</button>
+        <p class="bubble-title" id="puppy-title">안녕하세요!<br>무엇을 도와드릴까요?</p>
+        <ul class="bubble-menu">
+          <li><button type="button" class="win-btn" data-target="window-why">핵심 요약 보기</button></li>
+          <li><button type="button" class="win-btn" data-target="window-mycom" data-tab="workExperience">프로젝트 보기</button></li>
+          <li><button type="button" class="win-btn" data-target="" data-tab="">사용 기술 보기</button></li>
+          <li><a class="win-btn" href="./assets/files/resume_seohee.pdf" download="resume_seohee.pdf">이력서 다운로드</a></li>
+          <li><button type="button" class="win-btn" data-target="window-contact">연락하기</button></li>
+          <li><button type="button" class="win-btn" data-action="font" aria-pressed="false">폰트 바꾸기</button></li>
+        </ul>
       </div>
-      <img src="./assets/images/speechBubble.png" alt="">
     </div>
-    <img src="./assets/images/puppy.gif" class="puppy" alt="">
   </div>
 
   <footer>

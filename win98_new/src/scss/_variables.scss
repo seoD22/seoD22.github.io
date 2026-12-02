@@ -1,0 +1,31 @@
+// Breakpoints
+$breakpoint-pc: 1280px;
+$breakpoint-tablet: 1024px;
+$breakpoint-mobile: 768px;
+$breakpoint-fold: 320px;
+
+// Color
+$color-green: #008080;
+$color-blue: #000080;
+$color-black: #000000;
+$color-white: #FFFFFF;
+$color-grey: #C0C0C0;
+$color-monoGrey: #C3C3C3;
+$color-deepGrey: #7F7F7F;
+$color-lightGrey: #DFDFDF;
+
+// etc
+$transition: 0.3s;
+$header-height: 50px;
+$bottomBar-height: 35px;
+
+// font-map
+$font-size-map: (
+  10: 13,
+  11: 14,
+  12: 15,
+  14: 17,
+  16: 19,
+  20: 24
+);
+

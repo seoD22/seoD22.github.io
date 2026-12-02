@@ -3,7 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Yun seohee’s INSIGHT</title>
+<title>윤서희 | 웹 퍼블리셔 포트폴리오</title>
+<meta name="description" content="KT 닷컴·마이알뜰폰·엔터프라이즈를 운영하며 Git 체계와 Dart Sass 빌드 환경을 도입해 코드 충돌 90%, 크로스 브라우징 이슈 80%를 줄인 3년차 웹 퍼블리셔 윤서희의 포트폴리오입니다.">
+<meta name="theme-color" content="#FBFBF8">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="윤서희 | 웹 퍼블리셔 포트폴리오">
+<meta property="og:description" content="KT 계열 대형 플랫폼을 운영하며 개발 환경과 협업 방식을 개선해 온 3년차 웹 퍼블리셔입니다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -11,94 +17,137 @@
 <script>try{if(sessionStorage.getItem('nav')==='1')document.documentElement.className='is-nav'}catch(e){}</script>
 </head>
 <body data-page="home">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
 <header>
   <h1><a class="logo" href="index.html">Yun Seo Hee</a></h1>
-  <nav><a href="index.html" data-n="home">Home</a><a href="about.html" data-n="about">About</a><a href="work.html" data-n="work">Work</a><a href="contact.html" data-n="contact">Contact</a></nav>
+  <nav aria-label="주요 메뉴"><a href="index.html" data-n="home">Home</a><a href="about.html" data-n="about">About</a><a href="project.html" data-n="project">Project</a></nav>
 </header>
-<main>
+<main id="main" tabindex="-1">
 <section class="visual wrap">
   <div>
     <h2 class="disp"><span class="ln">SEOHEE</span><span class="ln">INSIGHT</span></h2>
-    <p class="vsub">소통, 협동, 행동하는 웹퍼블리셔</p>
+    <p class="vsub">웹페이지 구축부터 대형 플랫폼 운영을 맡았습니다.<br>HTML, SCSS 퍼블리싱을 바탕으로 개발 환경과 협업 방식을 개선해왔습니다.</p>
   </div>
 </section>
 
+<h2 class="sr-only">전문 분야</h2>
+<p class="sr-only">웹 접근성, 반응형 웹, 디자인 시스템, 빌드 자동화, Git Flow</p>
 <div class="marquee-container" aria-hidden="true">
   <div class="marquee-track">
-    <span class="marquee-item">1994.10.13</span>
-    <span class="marquee-item">책임감</span>
-    <span class="marquee-item">긍정적인 소통</span>
-    <span class="marquee-item">퍼블리셔</span>
+    <span class="marquee-item">Web Accessibility</span>
+    <span class="marquee-item">Responsive Web</span>
+    <span class="marquee-item">Design System</span>
+    <span class="marquee-item">Build Automation</span>
+    <span class="marquee-item">Git Flow</span>
   </div>
 </div>
 
-<section class="kw wrap">
-  <h2 class="sr-only">나를 소개하는 키워드</h2>
-  <div class="kw-fix"><span class="ln">YUNSEOHEE</span></div>
-  <div class="kw-row"><span class="ln">COMMUNICATION</span></div>
-  <div class="kw-row"><span class="ln">BEHAVIOR</span></div>
-  <div class="kw-row"><span class="ln">COOPERATION</span></div>
+<section class="blk-sec wrap" id="highlights" aria-labelledby="hl-t">
+  <h2 class="sr-only" id="hl-t">경력 한 줄 요약</h2>
+  <ul class="task-list">
+    <li><b><i>01</i>누구든 볼 수 있는 웹</b><span>K-WAX로 접근성 항목을 진단하고, 미준수 항목을 일괄 보수하며 WAI-ARIA를 도입했습니다.<br><a class="lnk" href="project-mvno.html#a11y">웹접근성 개선 사례 보기</a></span></li>
+    <li><b><i>02</i>효율적인 소통</b><span>수동 파일 공유를 Git/GitLab 기반 Git Flow로 전환해 코드 충돌을 90% 줄였습니다.<br><a class="lnk" href="project-mvno.html#gitflow">Git Flow 적용 사례 보기</a></span></li>
+    <li><b><i>03</i>쉽고 편한 가이드</b><span>KDS 가이드 기반 에셋과 data-attribute 기반 공통 UI로 반복 작업을 줄였습니다.<br><a class="lnk" href="project-ktcom.html#kds">KT 닷컴 KDS 사례 보기</a><a class="lnk" href="project-mvno.html#ui">KT 마이알뜰폰 공통 UI 사례 보기</a></span></li>
+  </ul>
 </section>
 
-<section class="spread"><div class="spread-in">
-  <div class="sp-img"><img src="images/exp_04_3.png" alt=""></div><div class="sp-img"><img src="images/sp_01.png" alt=""></div><div class="sp-img"><img src="images/exp_03_1.png" alt=""></div>
-  <div class="sp-img"><img src="images/sp_02.png" alt=""></div><div class="sp-img"><img src="images/sp_03.png" alt=""></div><div class="sp-img"><video src="images/video_profile.mp4" autoplay muted loop playsinline></video></div>
-  <h2 class="sp-txt">Responsible Solutions<br>Meticulous detail</h2>
-</div></section>
-<section class="sp-desc wrap">
-  <h3>소통과 배움으로 함께 성장하는 긍정적인 동료</h3>
-  <div class="sp-desc-sm">
-    <p>혼자보다는 팀원들과 지식을 나누고 함께 소통할 때 더 큰 시너지가 난다고 믿습니다.</p>
-    <p>어려운 도전일수록 더 큰 성취감을 느끼는 만큼, 저를 한 단계 더 성장시킬 수 있는 일이라면 언제든 적극적으로 뛰어들 준비가 되어 있습니다. 부족한 부분은 끊임없이 채워가며, 늘 팀에 긍정적인 시너지를 주는 든든한 동료가 되겠습니다.</p>
+<section class="proof wrap" id="proof" aria-labelledby="proof-t">
+  <h2 class="sec-t" id="proof-t">실무 경험</h2>
+  <p class="proof-lead">실무 경력과 일정 준수, 개발 환경 개선 결과를 정리했습니다.<br>수치마다 어떤 작업의 결과인지 함께 적었고, 자세한 내용은 각 프로젝트에 정리했습니다.</p>
+  <div class="pj">
+    <div class="pj-stats hl">
+      <div class="stat em"><strong>3<em>년</em></strong><p>실무 경력</p><small>와커스 2023.06 ~ 2024.03 / 엘루오씨앤씨 2024.09 ~ 2026.10</small></div>
+      <div class="stat txt"><strong>100%<em></em></strong><p>일정 준수</p><small>KT 닷컴 · 직접 배포가 필요한 다수의 혜택 페이지 일정 엄수</small></div>
+    </div>
+    <div class="pj-stats">
+      <div class="stat"><strong>90<em>%</em></strong><p>코드 충돌 감소</p><small>KT 마이알뜰폰 - Git/GitLab 형상 관리 체계 구축</small></div>
+      <div class="stat"><strong>80<em>%</em></strong><p>크로스 브라우징 이슈 감소</p><small>KT 마이알뜰폰 - Dart Sass 환경 도입</small></div>
+      <div class="stat"><strong>70<em>%</em></strong><p>작업 시간 감소</p><small>KT 닷컴 - KDS 가이드 기반 퍼블 에셋 적용</small></div>
+      <div class="stat"><strong>30<em>%</em></strong><p>작업 시간 단축 (약)</p><small>KT 마이알뜰폰 - npm 기반 자동화 빌드 환경 구축</small></div>
+    </div>
   </div>
+</section>
+
+<section class="works wrap" id="works" aria-labelledby="works-t">
+  <h2 class="sec-t" id="works-t">프로젝트</h2>
+    <article class="wk">
+      <a class="wk-img" href="project-ktcom.html" tabindex="-1" aria-hidden="true"><img src="images/work_01.webp" width="882" height="662" loading="lazy" decoding="async" alt=""></a>
+      <div class="wk-txt"><p class="ty">운영 · 유지보수</p><h3>KT 닷컴</h3><p class="cp">2026.06 - 2026.10 · 엘루오씨앤씨</p><p>상품·혜택·소상공인 페이지를 CMS에서 운영하며, KDS 가이드 기반 퍼블 에셋으로 작업 시간을 70% 줄였습니다.</p><p class="role"><b>역할</b>상품·혜택·소상공인 페이지 퍼블리싱 및 운영, KDS 에셋 적용, 외부 기획자 소통·검수</p><ul class="wk-tags" aria-label="기술 스택"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>KDS</li><li>CMS</li></ul><a class="more" href="project-ktcom.html">자세히 보기</a></div>
+    </article>
+    <article class="wk">
+      <a class="wk-img" href="project-mvno.html" tabindex="-1" aria-hidden="true"><img src="images/work_02.webp" width="882" height="662" loading="lazy" decoding="async" alt=""></a>
+      <div class="wk-txt"><p class="ty">리뉴얼 · 운영</p><h3>KT 마이알뜰폰</h3><p class="cp">2025.02 - 2026.05 · 엘루오씨앤씨</p><p>KT 알뜰폰 서비스의 주요 페이지를 반응형으로 리뉴얼하고, Git/GitLab 체계와 Dart Sass 빌드 환경을 구축했습니다.</p><p class="role"><b>역할</b>메인·홈·셀프개통 리뉴얼(기여도 70%), 마이페이지(50%), 형상 관리·빌드 환경 구축, 웹접근성 보수</p><ul class="wk-tags" aria-label="기술 스택"><li>HTML5</li><li>SCSS</li><li>JavaScript</li><li>Git/GitLab</li><li>npm</li></ul><a class="more" href="project-mvno.html">자세히 보기</a></div>
+    </article>
+    <article class="wk">
+      <a class="wk-img" href="project-enterprise.html" tabindex="-1" aria-hidden="true"><img src="images/work_03.webp" width="882" height="662" loading="lazy" decoding="async" alt=""></a>
+      <div class="wk-txt"><p class="ty">리뉴얼 · 운영</p><h3>KT 엔터프라이즈</h3><p class="cp">2024.09 - 2025.01 · 엘루오씨앤씨</p><p>메인·서브 페이지를 리뉴얼하고, 관리자 페이지로 사이트 운영과 인사이트 콘텐츠를 관리했습니다.</p><p class="role"><b>역할</b>메인·서브페이지 리뉴얼, 유지·관리, 인사이트 콘텐츠 관리</p><ul class="wk-tags" aria-label="기술 스택"><li>HTML5</li><li>CSS3</li><li>관리자 페이지</li><li>TortoiseSVN</li></ul><a class="more" href="project-enterprise.html">자세히 보기</a></div>
+    </article>
+    <article class="wk">
+      <a class="wk-img" href="project-workers.html" tabindex="-1" aria-hidden="true"><img src="images/hosp_03.webp" width="2400" height="1050" loading="lazy" decoding="async" alt=""></a>
+      <div class="wk-txt"><p class="ty">신규 제작</p><h3>병원 사이트 · CMS 페이지</h3><p class="cp">2023.06 – 2024.03 · 와커스</p><p>병원별 브랜드에 맞춘 사이트와 CMS 페이지를 제작했습니다.</p><p class="role"><b>역할</b>병원 사이트 퍼블리싱, CMS 페이지 제작</p><ul class="wk-tags" aria-label="기술 스택"><li>HTML5</li><li>CSS3</li><li>CMS</li></ul><a class="more" href="project-workers.html">자세히 보기</a></div>
+    </article>
+</section>
+
+<section class="blk-sec toolbox wrap" id="toolbox" aria-labelledby="tb-t">
+  <h2 class="sec-t" id="tb-t">주로 사용하는 기술</h2>
+  <p class="sec-lead">프로젝트에서 사용한 도구와 협업 경험을 함께 정리했습니다.</p>
+  <div class="tb-grid"><div class="tb"><h3>HTML과 시맨틱 마크업</h3><ul><li>HTML5</li><li>시맨틱 마크업</li><li>웹표준</li><li>웹접근성</li><li>크로스브라우징</li></ul><p>웹표준과 접근성을 기본으로 마크업합니다.</p></div><div class="tb"><h3>SCSS와 반응형 스타일</h3><ul><li>CSS3</li><li>SCSS</li><li>반응형 웹</li></ul><p>Dart Sass 환경에서 유지보수하기 쉬운 스타일을 작성합니다.</p></div><div class="tb"><h3>JavaScript 인터랙션</h3><ul><li>JavaScript</li><li>jQuery</li><li>GSAP</li></ul><p>UI 동작과 스크롤 인터랙션을 구현합니다.</p></div><div class="tb"><h3>빌드와 형상 관리</h3><ul><li>npm</li><li>PostCSS</li><li>Autoprefixer</li><li>Git Flow</li><li>GitLab/GitHub</li></ul><p>자동화 빌드 환경과 Git 기반 버전 관리를 구축했습니다.</p></div><div class="tb"><h3>CMS</h3><ul><li>CMS</li><li>관리자 페이지</li></ul><p>CMS 환경에서 화면을 구현하고 수정했으며, 콘텐츠 업로드를 진행했습니다.</p></div><div class="tb"><h3>협업 도구</h3><ul><li>Figma</li><li>Git</li><li>Photoshop</li><li>Claude Code</li><li>ChatGPT</li><li>Gemini</li></ul><p>피그마와 깃을 통해 작업을 공유하고, AI 도구를 업무에 도입해 생산성을 높였습니다.</p></div></div>
 </section>
 
 <h2 class="sr-only">Skills</h2>
-<p class="sr-only">HTML/CSS, Photoshop, Javascript, Figma, GitHub/GitLab, jQuery, GSAP</p>
+<p class="sr-only">HTML/CSS, SCSS, Javascript, jQuery, GSAP, WAI-ARIA, Figma, Photoshop, GitHub/GitLab</p>
 <div class="marquee-container" aria-hidden="true">
   <div class="marquee-track">
     <span class="marquee-item">HTML/CSS</span>
-    <span class="marquee-item">Photoshop</span>
+    <span class="marquee-item">SCSS</span>
     <span class="marquee-item">Javascript</span>
-    <span class="marquee-item">Figma</span>
-    <span class="marquee-item">GitHub/GitLab</span>
     <span class="marquee-item">jQuery</span>
     <span class="marquee-item">GSAP</span>
+    <span class="marquee-item">WAI-ARIA</span>
+    <span class="marquee-item">Figma</span>
+    <span class="marquee-item">Photoshop</span>
+    <span class="marquee-item">GitHub/GitLab</span>
   </div>
 </div>
 
-<section class="works wrap">
-  <h2 class="sec-t">Works</h2>
-    <article class="wk">
-      <div class="wk-img"><img src="images/work_01.png" alt="KT 닷컴 작업 이미지"></div>
-      <div class="wk-txt"><h3>KT 닷컴</h3><p class="cp">엘루오씨앤씨</p><p>상품 · 혜택 · 소상공인 페이지 담당<br>웹 접근성과 웹 표준을 고려한 퍼블리싱을 구현했습니다.</p><a class="more" href="work.html">경력기술 보기</a></div>
-    </article>
-    <article class="wk">
-      <div class="wk-img"><img src="images/work_02.png" alt="KT MVNO (마이알뜰폰) 작업 이미지"></div>
-      <div class="wk-txt"><h3>KT MVNO (마이알뜰폰)</h3><p class="cp">엘루오씨앤씨</p><p>반응형 웹 · 빌드/개발 프로세스 개선 · 주요 페이지 리뉴얼<br>반응형 마크업과 UI 구현을 담당했습니다.</p><a class="more" href="work.html">경력기술 보기</a></div>
-    </article>
-    <article class="wk">
-      <div class="wk-img"><img src="images/work_03.png" alt="KT 엔터프라이즈 작업 이미지"></div>
-      <div class="wk-txt"><h3>KT 엔터프라이즈</h3><p class="cp">엘루오씨앤씨</p><p>메인 및 서브 페이지 리뉴얼과 운영 · 보수를 담당했습니다.</p><a class="more" href="work.html">경력기술 보기</a></div>
-    </article>
+<!-- <section class="kw wrap">
+  <h2 class="sr-only">일하는 방식</h2>
+  <div class="kw-fix"><span class="ln">YUNSEOHEE</span></div>
+  <div class="kw-row"><span class="ln">STANDARDIZE</span></div>
+  <div class="kw-row"><span class="ln">AUTOMATE</span></div>
+  <div class="kw-row"><span class="ln">COLLABORATE</span></div>
+</section> -->
+
+<section class="spread">
+  <div class="spread-in">
+    <div class="sp-img"><img src="images/exp_04_3.webp" width="1201" height="1600" loading="lazy" decoding="async" alt=""></div><div class="sp-img"><img src="images/sp_01.webp" width="1600" height="1454" loading="lazy" decoding="async" alt=""></div><div class="sp-img"><img src="images/exp_03_1.webp" width="1600" height="1067" loading="lazy" decoding="async" alt=""></div>
+    <div class="sp-img"><img src="images/sp_02.webp" width="1600" height="1454" loading="lazy" decoding="async" alt=""></div><div class="sp-img"><img src="images/sp_03.webp" width="1337" height="1600" loading="lazy" decoding="async" alt=""></div><div class="sp-img"><video src="images/video_profile.mp4" autoplay muted loop playsinline aria-hidden="true"></video></div>
+    <h2 class="sp-txt">Responsible Solutions<br>Meticulous detail</h2>
+  </div>
 </section>
 
-<section class="banner-wrap wrap"><div class="banner">
+<section class="sp-desc wrap">
+  <h3>함께하고 싶은 동료에서 신뢰하는 동료로</h3>
+  <div class="sp-desc-sm">
+    <p>작은 작업 하나에도 애정과 완성도를 쏟아부으며,<br>맡은 역할은 끝까지 책임져 함께하는 동료들에게 신뢰를 주는 퍼블리셔입니다.</p>
+    <p>부족한 부분은 끊임없이 채워가며, 늘 팀에 긍정적인 시너지를 주는 든든한 동료가 되겠습니다.</p>
+  </div>
+</section>
+
+<!-- <section class="banner-wrap wrap"><div class="banner">
   <div class="bn-img">
-    <!-- <img src="images/banner.svg" alt=""> -->
-    <video src="images/video_seohee.mp4" autoplay muted loop playsinline></video>
+    <video src="images/video_seohee.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
   </div>
   <div class="bn-txt"><h2>함께하고 싶은 동료에서<br>신뢰하는 동료로</h2><p>작은 작업 하나에도 애정과 완성도를 쏟아부으며,<br>맡은 역할은 끝까지 책임져 함께하는 동료들에게 신뢰를 주는 퍼블리셔입니다.</p></div>
-</div></section>
-
-<section class="ct wrap">
+</div></section> -->
+<section class="ct wrap" id="contact">
   <h2 class="disp"><span class="ln"><span>Web Publisher</span></span><span class="ln"><span>Portfolio</span></span></h2>
-  <div class="ct-meta"><a href="mailto:cobbt258@naver.com">Email cobbt258@naver.com</a><a href="tel:01054805732">Tel. 010-5480-5732</a></div>
+  <div class="ct-meta"><a href="mailto:cobbt258@naver.com">Email cobbt258@naver.com</a><button type="button" data-copy="cobbt258@naver.com">이메일 복사</button></div>
 </section>
 </main>
 <footer><span>© 2026 Yun Seo Hee</span><span>Web Publisher</span></footer>
 <div class="cover" id="cover"></div>
-<div class="toast" id="toast">이메일 주소를 복사했어요</div>
+<div class="toast" id="toast" role="status" aria-live="polite">이메일 주소를 복사했어요</div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>

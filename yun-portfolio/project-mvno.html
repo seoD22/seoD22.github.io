@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KT 마이알뜰폰 — 윤서희 | 웹 퍼블리셔</title>
+<meta name="description" content="KT 알뜰폰 서비스 ‘마이알뜰폰’의 주요 페이지를 반응형으로 리뉴얼하고, 개발 환경과 협업 체계를 새로 만들었습니다.">
+<meta name="theme-color" content="#FBFBF8">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="KT 마이알뜰폰 — 윤서희 | 웹 퍼블리셔">
+<meta property="og:description" content="KT 알뜰폰 서비스 ‘마이알뜰폰’의 주요 페이지를 반응형으로 리뉴얼하고, 개발 환경과 협업 체계를 새로 만들었습니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.min.css">
+<script>try{if(sessionStorage.getItem('nav')==='1')document.documentElement.className='is-nav'}catch(e){}</script>
+</head>
+<body data-page="project">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header>
+  <h1><a class="logo" href="index.html">Yun Seo Hee</a></h1>
+  <nav aria-label="주요 메뉴"><a href="index.html" data-n="home">Home</a><a href="about.html" data-n="about">About</a><a href="project.html" data-n="project">Project</a></nav>
+</header>
+<main id="main" tabindex="-1">
+<section class="ph wrap">
+  <a class="pd-back" href="project.html">← 프로젝트 목록</a>
+  <p class="pd-ty">리뉴얼 · 운영</p>
+  <h2 class="disp">KT 마이알뜰폰</h2>
+  <p class="ph-sub">KT 알뜰폰 서비스 ‘마이알뜰폰’의 주요 페이지를 반응형으로 리뉴얼하고, 개발 환경과 협업 체계를 새로 만들었습니다.</p>
+</section>
+
+<section class="pd-ov wrap" id="overview" aria-label="프로젝트 개요">
+  <div class="pd-img"><img src="images/work_02.webp" width="882" height="662" alt="KT 마이알뜰폰 대표 화면"></div>
+  <dl class="pd-meta">
+    <div><dt>유형</dt><dd>리뉴얼 · 운영</dd></div>
+    <div><dt>기간</dt><dd>2025.02 - 2026.05</dd></div>
+    <div><dt>소속</dt><dd>엘루오씨앤씨</dd></div>
+    <div><dt>환경</dt><dd>반응형 웹 (Responsive Web)</dd></div>
+    <div><dt>역할</dt><dd>메인·홈·셀프개통 리뉴얼(기여도 70%), 마이페이지(50%), 형상 관리·빌드 환경 구축, 웹접근성 보수</dd></div>
+  </dl>
+</section>
+
+<section class="pd-sec wrap" id="work">
+  <h2 class="sec-t">작업 내용과 결과</h2>
+  <div class="pd-blk">
+    <h3 class="sub-t">담당한 작업</h3>
+    <ul class="task-list">
+        <li><b>주요 페이지 리뉴얼</b><span>메인 페이지(기여도 70%) · 마이알뜰폰 홈(70%) · 셀프개통 프로세스(70%) · 마이페이지(50%)</span></li>
+        <li id="build"><b>개발 환경</b><span>npm 기반 자동화 빌드 환경 구축 (Sass/SCSS 컴파일러, PostCSS, Autoprefixer 적용), 브라우저 호환성 문제 해결</span></li>
+        <li id="gitflow"><b>형상 관리</b><span>Git/GitLab 체계 구축, Git Flow 적용, 수동 파일 공유(이메일/압축파일)를 Git 기반 버전 관리로 전환, 내부망/외부망 분리 관리 체계 수립</span></li>
+        <li id="ui"><b>공통 UI</b><span>data-attribute 기반 공통 UI 체계 제작</span></li>
+        <li id="a11y"><b>웹 접근성(VOS)</b><span>KT 사내 웹 접근성 검증 도구(K-WAX)로 주요 서비스 페이지의 접근성 항목 진단, 대체 텍스트·명료성·입력 도움·예측 가능성 등 미준수 항목 일괄 보수 및 마크업 개선, WAI-ARIA 속성 도입</span></li>
+      </ul>
+  </div>
+  <div class="pd-blk" id="result">
+    <h3 class="sub-t">작업 결과</h3>
+    <div class="pj"><div class="pj-stats"><div class="stat"><strong>90<em>%</em></strong><p>코드 충돌 감소</p><small>Git/GitLab 형상 관리 체계 구축</small></div><div class="stat"><strong>80<em>%</em></strong><p>크로스 브라우징 이슈 감소</p><small>Dart Sass 환경 도입</small></div><div class="stat"><strong>30<em>%</em></strong><p>작업 시간 단축 (약)</p><small>npm 기반 자동화 빌드 환경 구축</small></div></div></div>
+      <ul class="task-list">
+        <li><b>협업</b><span>수동 파일 공유로 생기던 소스 코드 충돌을 Git/GitLab 체계로 줄이고, 이력 관리를 효율화했습니다.</span></li>
+        <li><b>호환성</b><span>Dart Sass 환경과 자동화 빌드로 브라우저별 이슈를 줄이고 작업 시간을 단축했습니다.</span></li>
+        <li><b>접근성</b><span>미준수 항목을 일괄 보수하고 WAI-ARIA를 도입해 스크린 리더 지원을 강화했습니다.</span></li>
+      </ul>
+    <!-- DUMMY: 웹접근성은 수치가 없어 정성 결과로 적었습니다. K-WAX 진단 항목 수, 보수 건수 등 숫자가 있으면 위 목록에 추가하세요 -->
+  </div>
+  <div class="pd-blk">
+    <h3 class="sub-t">기술 및 구현 특징</h3>
+    <ul class="task-list">
+        <li><b>반응형 마크업</b><span>반응형 그리드와 컴포넌트 재사용성을 고려한 마크업 구조 설계 (메인 페이지)</span></li>
+        <li><b>대용량 데이터 UI</b><span>대용량 마이데이터 인터페이스 정돈 및 UX 개선 (마이알뜰폰 홈)</span></li>
+        <li><b>상태별 UI</b><span>회원 상태(유형)별 UI/UX, 동적 팝업, 복합 폼 모듈 구현 (셀프개통) · 정회원/준회원/미인증 등 케이스별 조건부 UI 마크업 및 분기 처리 (마이페이지)</span></li>
+        <li><b>공통 UI</b><span>data-attribute 기반으로 화면 간 UI를 같은 방식으로 재사용</span></li>
+        <li><b>빌드 자동화</b><span>npm 기반 Sass 컴파일 · PostCSS · Autoprefixer 자동화</span></li>
+      </ul>
+  </div>
+</section>
+
+<section class="blk-sec toolbox wrap" id="tech">
+  <h2 class="sec-t">사용 기술</h2>
+  <div class="tb-grid"><div class="tb"><h3>마크업 · 스타일</h3><ul><li>HTML5</li><li>SCSS (Dart Sass)</li><li>반응형 웹</li></ul></div><div class="tb"><h3>스크립트 · 자동화</h3><ul><li>JavaScript</li><li>npm</li><li>PostCSS</li><li>Autoprefixer</li></ul></div><div class="tb"><h3>협업 · 품질</h3><ul><li>Git/GitLab</li><li>Git Flow</li><li>K-WAX</li><li>WAI-ARIA</li></ul></div></div>
+</section>
+
+<section class="shots wrap" id="screens">
+  <h2 class="sec-t">프로젝트 화면</h2>
+  <div class="swiper pd-swiper" aria-label="프로젝트 화면 캡처">
+    <div class="swiper-wrapper"><figure class="swiper-slide" data-title="화면 캡처 1 · 주요 화면 구성"><img src="images/work_02.webp" width="882" height="662" alt="화면 캡처 1 · 주요 화면 구성"></figure><figure class="swiper-slide" data-title="화면 캡처 2 · 화면 모음"><img src="images/mvno_3.webp" width="2400" height="1050" loading="lazy" decoding="async" alt="화면 캡처 2 · 화면 모음"></figure><figure class="swiper-slide" data-title="화면 캡처 3 · 공통 UI 가이드"><img src="images/mvno_1.webp" width="882" height="662" loading="lazy" decoding="async" alt="화면 캡처 3 · 공통 UI 가이드"></figure><figure class="swiper-slide" data-title="화면 캡처 4 · 웹 접근성 결함 체크리스트"><img src="images/mvno_2.webp" width="882" height="662" loading="lazy" decoding="async" alt="화면 캡처 4 · 웹 접근성 결함 체크리스트"></figure></div>
+  </div>
+  <div class="shots-bar">
+    <p class="shots-cap" aria-live="polite"></p>
+    <div class="shots-ctl"><button type="button" class="shots-prev" aria-label="이전 화면">←</button><span class="shots-pg">01 / 04</span><button type="button" class="shots-next" aria-label="다음 화면">→</button></div>
+  </div>
+</section>
+
+<nav class="pd-nav wrap" aria-label="프로젝트 이동">
+  <a class="prev" href="project-workers.html"><small>← 이전 프로젝트</small>병원 사이트 · CMS 페이지</a>
+  <a class="next" href="project-ktcom.html"><small>다음 프로젝트 →</small>KT 닷컴</a>
+</nav>
+<section class="ct wrap" id="contact">
+  <h2 class="disp"><span class="ln"><span>Web Publisher</span></span><span class="ln"><span>Portfolio</span></span></h2>
+  <div class="ct-meta"><a href="mailto:cobbt258@naver.com">Email cobbt258@naver.com</a><button type="button" data-copy="cobbt258@naver.com">이메일 복사</button></div>
+</section>
+</main>
+<footer><span>© 2026 Yun Seo Hee</span><span>Web Publisher</span></footer>
+<div class="cover" id="cover"></div>
+<div class="toast" id="toast" role="status" aria-live="polite">이메일 주소를 복사했어요</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+<script src="src/js/common.js"></script>
+<script src="src/js/project-detail.js"></script>
+</body>
+</html>

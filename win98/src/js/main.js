@@ -9,6 +9,7 @@
    - DesktopIcon  : 바탕화면 아이콘 → data-target(창 id)으로 창 열기
    - Tabs         : 창 안의 탭 (HTML 기반, 창마다 독립 동작)
    - Clock        : 작업표시줄 시계
+   - HelpPuppy    : 강아지 도우미
 
    [창 추가 방법]
    1) HTML에 .win-content 바로 아래 .window 를 복사하고 고유 id 부여
@@ -682,6 +683,55 @@ class FontToggle {
 }
 
 
+/* --------------------------------------------------------------------------
+   HelpPuppy  (강아지 도우미)
+   - 강아지를 누르면 말풍선이 열리고/닫힘 (Esc, × 버튼으로도 닫힘)
+   - 말풍선 안 [data-target] 버튼: 창을 열고 말풍선은 닫음
+   - 자동으로 한 번 말을 거는 건 바깥(Init)에서 open() 으로 처리
+   -------------------------------------------------------------------------- */
+class HelpPuppy {
+  /**
+   * @param {HTMLElement} root   .help-puppy
+   * @param {Launcher} launcher
+   */
+  constructor(root, launcher) {
+    this.root = root;
+    this.toggleBtn = root.querySelector('.puppy-btn');
+    this.bubble = root.querySelector('.bubble');
+    this.closeBtn = root.querySelector('.bubble-close');
+
+    this.toggleBtn.addEventListener('click', () => (this.isOpen ? this.close() : this.open()));
+    this.closeBtn.addEventListener('click', () => this.close({ restoreFocus: true }));
+
+    root.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && this.isOpen) this.close({ restoreFocus: true });
+    });
+
+    if (launcher && typeof launcher.bind === 'function') {
+      launcher.bind(this.bubble, () => this.close());
+    }
+  }
+
+  get isOpen() {
+    return !this.bubble.hidden;
+  }
+
+  open() {
+    this.bubble.hidden = false;
+    this.toggleBtn.setAttribute('aria-expanded', 'true');
+  }
+
+  /** @param {{restoreFocus?: boolean}} [options]  true 면 강아지 버튼으로 포커스를 돌려줌 */
+  close({ restoreFocus = false } = {}) {
+    this.bubble.hidden = true;
+    this.toggleBtn.setAttribute('aria-expanded', 'false');
+    if (restoreFocus) this.toggleBtn.focus();
+  }
+}
+
+
+
+
 /* ==========================================================================
    Init
    ========================================================================== */
@@ -691,6 +741,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   new Taskbar(footer, manager);
   new Clock(footer);
+
+  const puppyRoot = document.querySelector('.help-puppy');
+  if (puppyRoot) {
+    new HelpPuppy(puppyRoot, typeof launcher !== 'undefined' ? launcher : null);
+  }
 
   /* 팝업 창 일괄 등록 (탭 패널 같은 중첩 .window 는 제외됨) */
   manager.registerAll('.win-content > .window');
@@ -712,7 +767,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* 폰트 바꾸기 */
-  const fontBtn = document.querySelector('.help-puppy .bubble-txt button');
+  const fontBtn = document.querySelector('.help-puppy [data-action="font"]');
   if (fontBtn) new FontToggle(fontBtn);
 });
 

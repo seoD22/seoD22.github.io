@@ -1,25 +1,26 @@
-@import 'variables';
+@use "sass:map";
+@use 'variables';
 
 @mixin tablet {
-	@media (max-width: #{$breakpoint-tablet}) {
+	@media (max-width: #{variables.$breakpoint-tablet}) {
 		@content;
 	}
 }
 
 @mixin mobile {
-	@media (max-width: #{$breakpoint-mobile}) {
-		@content;
-	}
+  @media (max-width: #{variables.$breakpoint-mobile}) {
+    @content;
+  }
 }
 
 @mixin fold {
-	@media (max-width: #{$breakpoint-fold}) {
+	@media (max-width: #{variables.$breakpoint-fold}) {
 		@content;
 	}
 }
 
 @mixin desktop-hover {
-  @media (min-width: #{$breakpoint-tablet + 1px}) {
+  @media (min-width: #{variables.$breakpoint-tablet + 1px}) {
     &:hover {
       @content;
     }
@@ -39,7 +40,7 @@
 }
 
 @mixin fs($px, $alt: null) {
-  $alt-px: if($alt, $alt, map-get($font-size-map, $px));
+  $alt-px: if(sass($alt): $alt; else: map.get(variables.$font-size-map, $px));
 
   font-size: #{$px * 0.1}rem;
 

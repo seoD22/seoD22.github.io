@@ -18,6 +18,21 @@
   }
 }
 
+.proof {
+  padding-top: clamp(8rem, 12vw, 16rem);
+  padding-bottom: clamp(2.4rem, 4vw, 6.4rem);
+
+  .sec-t {
+    margin-bottom: 1.6rem
+  }
+
+  .proof-lead {
+    margin: 0 0 clamp(3.2rem, 5vw, 6.4rem);
+    color: $mute;
+    word-break: keep-all
+  }
+}
+
 .kw {
   height: calc(100svh - var(--h));
   display: flex;
@@ -353,5 +368,162 @@
     margin-left: 4.8rem;
     border-radius: 50%;
     background: $line;
+  }
+}
+
+// ───────── 홈: 한 줄 설명 / 프로젝트 카드 보강 / 사용 기술 ─────────
+.lnk {
+  display: inline-block;
+  margin: .8rem 2.4rem 0 0;
+  border-bottom: 1px solid $ink;
+  color: $ink;
+  font-weight: 500;
+  transition: color .3s, border-color .3s;
+
+  &:hover {
+    color: $accent;
+    border-color: $accent
+  }
+}
+
+.blk-sec {
+  padding-top: clamp(6.4rem, 9vw, 12rem);
+  padding-bottom: clamp(2.4rem, 4vw, 6.4rem);
+
+  .sec-lead {
+    margin: -.8rem 0 clamp(3.2rem, 5vw, 6.4rem);
+    color: $mute;
+    max-width: 38em;
+    word-break: keep-all
+  }
+
+  .task-list {
+    margin-top: 0;
+
+    li {
+      grid-template-columns: 28rem 1fr;
+      padding: 2.4rem 0
+    }
+
+    b {
+      font-family: $disp;
+      font-size: 2rem;
+      line-height: 1.35;
+      word-break: keep-all
+    }
+
+    b i {
+      margin-right: 1.2rem;
+      font-style: normal;
+      color: $accent
+    }
+
+    @include sp {
+      li {
+        grid-template-columns: 1fr
+      }
+    }
+  }
+}
+
+.works .wk {
+  .ty {
+    margin: 0 0 1.2rem;
+    color: $mute;
+    font-size: 1.3rem;
+    font-weight: 500;
+    letter-spacing: .02em
+  }
+
+  .cp {
+    margin-bottom: 1.6rem
+  }
+
+  .role {
+    margin-bottom: 1.6rem;
+    font-size: 1.5rem;
+
+    b {
+      margin-right: .8rem;
+      color: $ink
+    }
+  }
+
+  .wk-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    margin: 0 0 2.4rem;
+
+    li {
+      padding: .3rem 1.2rem;
+      border: 1px solid $line;
+      border-radius: 99.9rem;
+      color: $mute;
+      font-size: 1.3rem
+    }
+  }
+}
+
+.works.works-sub {
+  padding-top: clamp(2.4rem, 4vw, 4.8rem);
+  padding-bottom: clamp(4rem, 6vw, 8rem)
+}
+
+.toolbox {
+  .tb-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(1.2rem, 2vw, 2rem);
+
+    @media (max-width: 1000px) {
+      grid-template-columns: repeat(2, 1fr)
+    }
+
+    @include sp {
+      grid-template-columns: 1fr
+    }
+  }
+
+  .tb {
+    display: flex;
+    flex-direction: column;
+    padding: 2.4rem;
+    border-radius: $radius;
+    background: #F1F2EE;
+    transition: background .3s;
+
+    &:hover {
+      background: $sun
+    }
+
+    h3 {
+      margin: 0 0 1.6rem;
+      font-size: 2rem;
+      font-weight: 800;
+      line-height: 1.3;
+      word-break: keep-all
+    }
+
+    ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .8rem
+    }
+
+    li {
+      padding: .4rem 1.2rem;
+      border: 1px solid $line;
+      border-radius: 99.9rem;
+      background: $bg;
+      font-size: 1.4rem
+    }
+
+    p {
+      margin: 1.6rem 0 0;
+      color: $mute;
+      font-size: 1.5rem;
+      word-break: keep-all
+    }
   }
 }

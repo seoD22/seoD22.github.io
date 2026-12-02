@@ -139,6 +139,16 @@
       font-size: 1.4rem
     }
 
+    &.career {
+      .dt {
+        display: block;
+        width: 100%;
+      }
+      .has-dt {
+        padding-left: 0;
+      }
+    }
+
     &.skill ul {
       display: flex;
       flex-wrap: wrap;
